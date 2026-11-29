@@ -1,0 +1,34 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yo.click-fix",
+	"name": "Click Fix",
+	"version": "v1.0.0",
+	"developer": "Yo",
+	"description": "Corrige clicks dados unos frames antes de tiempo.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Activado",
+			"description": "Activa o desactiva la corrección de clicks.",
+			"default": true
+		},
+		"frames": {
+			"type": "int",
+			"name": "Frames de corrección",
+			"description": "Qué tan antes puede llegar tu click (en frames de 60 FPS, 1 frame = 16.7 ms). Aplica a cubo, bola, robot y araña al aterrizar o tocar orbes.",
+			"default": 5,
+			"min": 1,
+			"max": 10,
+			"control": {
+				"arrows": true,
+				"slider": true
+			}
+		}
+	}
+}
